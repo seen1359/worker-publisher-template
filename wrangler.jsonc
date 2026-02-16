@@ -1,0 +1,21 @@
+{
+	"$schema": "./node_modules/wrangler/config-schema.json",
+	"name": "worker-publisher-template",
+	"main": "./src/index.ts",
+	"compatibility_date": "2025-10-08",
+	"upload_source_maps": true,
+	"dispatch_namespaces": [
+		{
+			"binding": "DISPATCHER",
+			"namespace": "my-dispatch-namespace",
+			"remote": true
+		}
+	],
+	"observability": {
+		"enabled": true
+	},
+	"vars": {
+		"CLOUDFLARE_ACCOUNT_ID": "b813cdca793555fee696353a-da7fb96f42d42b8f7d0ce153434c0c55f7702675ffaf3183b00c1879a542b54fae4fa1d9635e3a750f82cc9bdec44ebe9055969383564914a4c6ff14e3292f96fc8cd889e02aacf3a949eefb153b1dfd988b4df862c746a67339a56583d3343f76a8c5cec9c9",
+		"READONLY": "true"
+	}
+}
